@@ -1,0 +1,184 @@
+.container{
+   /* border:2px solid;*/
+}
+.child1{
+    display:inline-block;
+    padding:10px;  
+}
+.child2{
+    display:inline-block;
+    padding:10px;
+    padding-left:1000px;
+}
+.container1{
+    position:relative;  
+}
+img{
+    width:100%;
+}
+h3{
+    position: absolute;
+    top:300px;
+    left:600px;
+    font-size: 40px;
+    color:white;
+}
+h3 span{
+    padding:10px;
+    background-color:rgb(31, 30, 30);
+}
+h2{
+    padding:10px;
+}
+.mainchild{
+    padding: 10px;
+    padding-left: 40px;
+}
+.child-1{
+    display:inline-block;
+    position:relative;
+    
+    width: 350px;
+
+}
+ img{
+        width:100%;
+    }
+.child-1 h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;;
+}
+.child-2{
+    display:inline-block;
+    position:relative;
+   
+    width: 350px;
+
+}
+ img{
+        width:100%;
+    }
+.child-2 h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;;
+}
+.child-3{
+    display:inline-block;
+    position:relative;
+  
+    width: 350px;
+
+}
+ img{
+        width:100%;
+    }
+.child-3 h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;;
+}
+.child-4{
+    display:inline-block;
+    position:relative;
+  
+    width: 350px;
+
+}
+ img{
+        width:100%;
+    }
+.child-4 h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;;
+}
+.mainchild1{
+    padding-left: 40px;
+    
+}
+.c-1{
+    display:inline-block;
+    position:relative;
+   
+    width: 350px;
+
+}
+ img{
+        width:100%;
+    }
+.c-1 h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;;
+}
+.c-2{
+    display:inline-block;
+    position:relative;
+    
+    width: 350px;
+
+}
+ img{
+        width:100%;
+    }
+.c-2 h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;;
+}
+.c-3{
+    display:inline-block;
+    position:relative;
+   
+    width: 350px;
+
+}
+ img{
+        width:100%;
+    }
+.c-3 h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;;
+}
+.c-4{
+    display:inline-block;
+    position:relative;
+    
+    width: 350px;
+
+}
+ img{
+        width:100%;
+    }
+.c-4 h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;;
+}
